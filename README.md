@@ -11,6 +11,7 @@
 🛠️ Skills
 
 - Python
+- Django
 - SQL
 - HTML
 - CSS
@@ -18,7 +19,6 @@
 - Git & GitHub 
 
 📚 Currently Learning
-
 - React, FAST APIs 
 - Data Structures and Algorithms
 
