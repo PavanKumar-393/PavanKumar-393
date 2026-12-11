@@ -1,6 +1,6 @@
-                                               👋 Hi, I'm Y. Pavan Kumar 
+                                               👋 Hi, I'm Yanamulapalli  Pavan Kumar 
 
-💻 Aspiring Full-Stack Developer
+💻 Aspiring Python Full-Stack Developer
 
 - 🎓 B.Tech Graduate (2026).
 - 🌱 Learning Full-Stack Development.
@@ -19,13 +19,13 @@
 - Git & GitHub 
 
 📚 Currently Learning
-- React, FAST APIs 
+- React  
 - Data Structures and Algorithms
 
 🤝 Connect With Me
 
 - GitHub: PavanKumar-393
-- LinkedIn: www.linkedin.com/in/yanamulapalli-pavan-kumar-618043304
+- LinkedIn: www.linkedin.com/in/yanamulapalli-pavan-kumar
 - Email : ypavankumar393@gmail.com
 
 
