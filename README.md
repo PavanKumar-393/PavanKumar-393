@@ -64,11 +64,10 @@ A Django-based web application featuring book management, user authentication, b
 ---
 
 ## 🤝 Connect With Me
-
 - 💻 GitHub: [PavanKumar-393](https://github.com/PavanKumar-393)
 - 🔗 LinkedIn: [Yanamulapalli Pavan Kumar](https://www.linkedin.com/in/yanamulapalli-pavan-kumar/)
+- 🌐 Portfolio: [Visit My Portfolio](https://pavankumar-393.github.io/Pavan-Portfolio/)
 - 📧 Email: [ypavankumar393@gmail.com](mailto:ypavankumar393@gmail.com)
-
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
