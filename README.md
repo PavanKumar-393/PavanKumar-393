@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Yanamulapalli Pavan Kumar
+#                                                 👋 Hi, I'm Yanamulapalli Pavan Kumar
 
 ### 💻 Aspiring Python Full-Stack Developer | AI & Web Development Enthusiast
 
@@ -36,6 +36,7 @@ I'm a 2026 B.Tech graduate transitioning into software development, passionate a
 - VS Code
 
 ---
+
 
 ## 🚀 Featured Projects
 
