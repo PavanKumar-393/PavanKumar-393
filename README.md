@@ -1,4 +1,4 @@
-#                                                 👋 Hi, I'm Yanamulapalli Pavan Kumar
+#                                                 👋 Hi, I'm Pavan Kumar Yanamulapalli 
 
 ### 💻 Aspiring Python Full-Stack Developer | AI & Web Development Enthusiast
 
