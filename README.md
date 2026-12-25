@@ -31,6 +31,8 @@ I'm a 2026 B.Tech graduate transitioning into software development, passionate a
 
 **Tools & Database**
 - Git & GitHub
+- Vercel
+- Render
 - MySQL
 - TiDB Cloud
 - VS Code
@@ -47,6 +49,14 @@ A full-stack route-planning application with alternative route comparison, inter
 - 🌐 [Live Website](https://routesmart-app.vercel.app/)
 - 💻 [GitHub Repository](https://github.com/PavanKumar-393/RouteSmart)
 
+
+### 🤖 AI Career Mentor – AI-Powered Career Guidance & Learning Platform
+
+A full-stack AI-powered career guidance platform that helps aspiring technology professionals explore career paths, assess technical skills, follow personalized learning roadmaps, interact with an AI mentor, and track their learning progress.
+
+- 🌐 [Live Website](https://ai-career-mentor-omega.vercel.app/)
+- 💻 [GitHub Repository](https://github.com/PavanKumar-393/AI_Career_Mentor)
+  
 ### 📚 Library Management System
 
 A Django-based web application featuring book management, user authentication, borrowing and returning books, due dates, and fine management.
